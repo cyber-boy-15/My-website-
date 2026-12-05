@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>TT BOOST - Cyber Boy</title>
+<style>
+body{background:#000; color:white; font-family:Arial; text-align:center; margin:0; padding:0;}
+.top{background:#111; padding:20px; border-bottom:2px solid #ff0050;}
+.badge{background:#ff0050; padding:5px 15px; border-radius:20px; font-weight:bold;}
+.box{background:#1a1a1a; margin:20px; padding:20px; border-radius:20px; border:1px solid #ff0050;}
+.price{font-size:25px; color:#00ff00; font-weight:bold;}
+button{background:#ff0050; color:white; border:none; padding:15px 30px; font-size:20px; border-radius:30px; font-weight:bold; margin:10px;}
+button:hover{background:white; color:black;}
+</style>
+</head>
+<body>
+
+<div class="top">
+<h1>🚀 TT BOOST</h1>
+<span class="badge">⚡ BY CYBER BOY 15 ⚡</span>
+<p>TikTok Grow Karanna Supiri Place Eka!</p>
+</div>
+
+<div class="box">
+<h2>🔥 1000 Views</h2>
+<p class="price">Rs. 100/=</p>
+<button onclick="order('1000 Views')">Order Karanna</button>
+</div>
+
+<div class="box">
+<h2>❤️ 100 Likes</h2>
+<p class="price">Rs. 150/=</p>
+<button onclick="order('100 Likes')">Order Karanna</button>
+</div>
+
+<div class="box">
+<h2>👥 100 Followers</h2>
+<p class="price">Rs. 300/=</p>
+<button onclick="order('100 Followers')">Order Karanna</button>
+</div>
+
+<p>Order karanna WhatsApp Message ekak yawanna!</p>
+<button style="background:#00a884;" onclick="alert('WhatsApp Number eka methana dapan!')">📩 WhatsApp Karanna</button>
+
+<script>
+function order(item){
+alert(item + " order eka select kala! 🔥\nWhatsApp eken message ekak yawanna!");
+}
+</script>
+</body>
+</html>
